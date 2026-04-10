@@ -15,7 +15,7 @@ public class GenericTask<T extends Number> {
         return number.doubleValue() - Math.floor(number.doubleValue());
     }
 
-    // d. Method to check the absolute value of two types (for example, Double and Float) to see if they are equal
+    // d. Method to check the absolute value of two types to see if they are equal
     public static boolean areAbsoluteValuesEqual(Number num1, Number num2) {
         return Math.abs(num1.doubleValue()) == Math.abs(num2.doubleValue());
     }
